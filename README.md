@@ -47,15 +47,15 @@
 
 ### Clash订阅链接
 
-- https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20270102.yaml
+- https://sfdr.zaixianyouxi.dpdns.org/uploads/2027/1/20270102.yaml
 
 ### V2ray订阅链接
 
-- https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20270102.txt
+- https://sfdr.zaixianyouxi.dpdns.org/uploads/2027/1/20270102.txt
   
 ### Sing-box订阅链接
 
-- https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20270102.json
+- https://sfdr.zaixianyouxi.dpdns.org/uploads/2027/1/20270102.json
 
 ## 更多clash节点订阅 ：
 
